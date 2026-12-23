@@ -66,3 +66,7 @@ PMTiles への変換は `pmtiles convert <入力>.mbtiles <出力>.pmtiles` で�
 - [Vite](https://vite.dev/)
 
 地図データ: [Natural Earth](https://www.naturalearthdata.com/)(パブリックドメイン)
+
+## ライセンス
+
+ソースコードは [MIT License](LICENSE) です。`data/` の地図データは Natural Earth に基づくもので、パブリックドメインです。
